@@ -1,0 +1,12 @@
+# 🟢 Project 1: Simple Login System 🔐
+
+Username = input("Enter Username:-")
+Password = (input("Enter pass:-"))
+if (Username == "swati"):
+    if(Password == "1118"):
+        print("Login Successfully")
+    else:
+        print("Wrong Credential!!")
+else:
+    print("User not found")
+
